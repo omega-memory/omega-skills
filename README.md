@@ -20,6 +20,7 @@ These aren't generic prompt templates. They're structured workflows with gates, 
 | **[architecture](skills/architecture/SKILL.md)** | System design with ADRs and tradeoff analysis | Forces 2-3 approaches with explicit tradeoffs before any implementation |
 | **[debugging-triage](skills/debugging-triage/SKILL.md)** | Structured bug investigation | 6-phase workflow: reproduce, classify, isolate, root cause, fix, guard — with deviation classification for fix scope |
 | **[post-incident](skills/post-incident/SKILL.md)** | Post-mortem after production incidents | 5-whys template, blast radius assessment, mandatory automated guard as output |
+| **[pushback](skills/pushback/SKILL.md)** | Strategic challenge before high-stakes decisions | 7 Founder Traps detection, steel-man-first protocol, auto-detect mode for irreversible decisions |
 
 ## Install
 
@@ -60,6 +61,7 @@ Once installed, invoke any skill by name in Claude Code:
 /architecture     — before building something new
 /debugging-triage — when investigating a bug
 /post-incident    — after resolving a production issue
+/pushback         — before any decision where being wrong is expensive
 ```
 
 ## Enhanced by OMEGA Memory
