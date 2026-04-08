@@ -1,0 +1,30 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+secrets*
+*.pem
+*.key
+*.p12
+
+# Claude Code
+CLAUDE.md
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+dist/
+*.egg-info/
+.venv/
+
+# Database
+*.db
